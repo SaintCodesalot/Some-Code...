@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Nekoweb site!</title>
+    <style>
+    body{
+             background-image:url("https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4122860/6be18404335f3c943401dd9e0d06e805e4b4f4f2/page_bg_raw.jpg?t=1762815652");
+             background-repeat:no-repeat;
+             background-size:cover;
+             background-color: #2a2727;
+             font-family: "MS Gothic", sans-serif;
+            }
+            .Main_Headers{
+                color:#f5e03a;
+                font-style:italic
+            }
+            #Intro{
+            	color:#ebc8cb ;
+            }
+            #Intro_subtext{
+            	color:#ffdae9 ;
+            
+            	font-weight:bold;
+            }
+            .Main{
+            	display:flex;
+            	
+            }
+            .Main div{
+            	background-color:Rgb(169, 92, 184,0.8);
+            	
+            	width:33%;
+            	
+            	margin:5px;
+            	
+            	padding:5px;
+            	
+            }
+            .bLeft{
+            	order:1;
+            	background-color:Rgb(169, 92, 184,0.8);
+            	margin-left:180px;
+
+            }
+            .lefttxt{
+            	
+            }
+            
+            
+            
+            .bCenter{
+            	order:2;
+            	background-color:Rgb(169, 92, 184,0.8);
+            }
+            .centertxt{
+            	
+            }
+            
+            
+            
+            .bRight{
+            	order:3;
+            	background-color:Rgb(169, 92, 184,0.8);
+            }
+            .righttxt{
+	
+            }
+            
+            #headsup{
+            	color:white;
+            	
+            	font-weight:bold;
+            	
+            	font-style:Italic;
+            }
+    </style>
+</head>
+<body>
+        <center> 
+            <h1 id = "Intro"> Welcome To The Site! </h1> 
+           
+            <h3 id = "Intro_subtext"> For your final challenge... Finish this site. AW H-</h3>
+        </center>
+        
+        <div class = "Main">
+        	
+      	<div class = "bLeft">
+      		
+		<div class = lefttxt>
+		<br>	
+        <h2 class="Main_Headers" id = "AboutSec"> A little about me </h2>
+         <p id = "aboutTxt"> blah blah blah blah blah blah blah</p>
+        <br>
+        <h2 class="Main_Headers" id = "AboutSec2"> So what this site even about??? </h2>
+        <p id = "AboutSite"> Listen to MOFD They're peak</p>
+        
+        </div>
+        
+		</div>
+        
+
+        
+        <div class = "bCenter">
+        	
+        <div class = centertxt>	
+        
+        <h2 class="Main_Headers" id = "GeneralSec"> Pretty hip and cool things I recomend rn </h2>
+        <p id = "reccomendationsTxt"> Another placeholder</p>
+        <h2 class="Main_Headers" id = "GeneralSec2" > Annoucements/stuffs :p </h2>
+        <p id = "annoucementsTxt"> Another placeholder txt pt 2</p>
+        
+        </div>
+        
+        </div>
+        
+        <div class = "bRight">
+        <div class = righttxt>	
+        <h2 class="Main_Headers" id = "DevelopmentSec"> Updates </h2>
+        <p id = updatestxt> You alr know</p>
+        <h2 class="Main_Headers" id = "MiscSec"> Other things!!! </h2>
+        <p id = "miscTxt"> Yepppp you know by now</p>
+        
+        </div>
+        
+        </div>
+        
+        </div>
+
+        
+        <h4 id = "headsup"> This site is underdevelopment as you see, but dont worry please stay tuned!</h4>
+        
+        
+    </body>
+
+</html>
